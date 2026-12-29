@@ -1,16 +1,18 @@
-### Hi, I'm TheBlaze
+### Serhii Kulichenko
 
-Freelance / private contractor specializing in **Telegram bot development**, **automation scripts**, and **small web backends**.
+Python developer. Telegram bots and Mini Apps, REST APIs, scraping, and AI automation.
 
-**What I build**
-- Telegram bots & Mini Apps (Python, aiogram / python-telegram-bot)
-- Automation & scraping utilities for business workflows
-- REST APIs and simple storefront / marketplace backends
-- Front-end prototypes (HTML/CSS/JS)
+**What I deliver**
+- Telegram bots and Mini Apps
+- REST APIs with Flask or FastAPI and SQLite
+- Scraping and browser automation (Python, Playwright, Puppeteer)
+- n8n workflows, MCP servers, chatbots
+
+**Samples**
+- Flask SQLite CRUD API: https://github.com/theblaze156/flask-sqlite-crud-api
+- Home Store Mini App: https://theblaze156.github.io/home-store-miniapp/
 
 **Stack**
-`Python` · `FastAPI` / `Flask` · `PostgreSQL` · `Redis` · `Telegram Bot API` · `HTML/CSS/JS`
+Python, Flask, FastAPI, SQLite, Telegram Bot API, Playwright, Puppeteer, n8n, MCP
 
-Most client work lives in **private repositories** under NDA. Public repos here are demos, learning projects, and portfolio samples.
-
-📫 Open to contract work involving bots, automation, and API integrations.
+$25/hr. Available to start immediately.
